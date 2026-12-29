@@ -43,13 +43,13 @@
   "dependencies": {
     "@actions/core": "3.0.1",
     "@actions/github": "9.1.1",
-    "@commitlint/lint": "21.2.4",
-    "@commitlint/load": "21.2.4",
-    "@commitlint/types": "21.2.3"
+    "@commitlint/lint": "21.3.0",
+    "@commitlint/load": "21.3.0",
+    "@commitlint/types": "21.3.0"
   },
   "pnpm": {
     "overrides": {
-      "@commitlint/types": "21.2.3"
+      "@commitlint/types": "21.3.0"
     },
     "onlyBuiltDependencies": [
       "esbuild"
